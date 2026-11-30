@@ -23,5 +23,5 @@
   I build for the internet on my free time
 </p>
 <p align="right">
-  I like cats and agent swarms.
+  I like cats and agent swarms
 </p>
