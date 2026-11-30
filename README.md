@@ -12,14 +12,11 @@
   Hi, I'm Rubén 
 </p>
 <p align="center">
-  A systems engineer and classical trombonist
+  I'm a trombonist and software engineer
 </p>  
 <p align="center">
-  I build for the internet on my free time
+  I like cats and agent swarms
 </p>  
 <p align="left">
   <a href='https://ko-fi.com/arzuparreta' target='_blank'><img height='32' style='border:0px;height:32px;' src='https://storage.ko-fi.com/cdn/kofi6.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
-</p>
-<p align="right">
-  I like cats and agent swarms
 </p>
