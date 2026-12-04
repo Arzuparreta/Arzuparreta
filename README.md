@@ -12,7 +12,7 @@
   Hi, I'm Rubén 
 </p>
 <p align="center">
-  I'm a trombonist and software developer
+  I'm a software developer and classical trombonist
 </p>  
 <p align="center">
   I like object oriented programming, cats and agent swarms
