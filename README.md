@@ -12,7 +12,7 @@
   I'm a software developer and classical trombonist
 </p>  
 <p align="center">
-  I like object oriented programming, cats and agent swarms
+  I like cats and agent swarms
 </p>  
 <p align="right">
   <a href='https://ko-fi.com/arzuparreta' target='_blank'><img height='32' style='border:0px;height:32px;' src='https://storage.ko-fi.com/cdn/kofi6.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
